@@ -58,25 +58,24 @@ const FacilityMap: React.FC = () => {
         (error) => {
           switch (error.code) {
             case error.PERMISSION_DENIED:
-              console.error('User denied the request for location.');
+              console.error("User denied the request for location.");
               break;
             case error.POSITION_UNAVAILABLE:
-              console.error('Location information is unavailable.');
+              console.error("Location information is unavailable.");
               break;
             case error.TIMEOUT:
-              console.error('The request to get user location timed out.');
+              console.error("The request to get user location timed out.");
               break;
             default:
-              console.error('An unknown error occurred.');
+              console.error("An unknown error occurred.");
               break;
           }
         }
       );
     } else {
-      console.error('Geolocation is not supported by this browser.');
+      console.error("Geolocation is not supported by this browser.");
     }
   };
-  
 
   useEffect(() => {
     if (clientLocation) {
@@ -363,9 +362,7 @@ const FacilityMap: React.FC = () => {
                       Get Directions
                     </button>
 
-                    <Link href="/recycle" className="btn-md btn-primary">
-                      Book Recycling
-                    </Link>
+                    {/* Book Recycling removed - recycling pages were removed */}
                   </div>
                 </div>
               </div>
@@ -382,9 +379,12 @@ const FacilityMap: React.FC = () => {
             <div className="text-black text-center text-xl md:text-3xl mt-4">
               Please allow the location permissions...
             </div>
-              <button onClick={handleAllowLocationClick} className="bg-emerald-500 text-white font-bold text-xl py-3 px-6 mt-8 rounded-full hover:bg-white-700">
-                Allow Location
-              </button>
+            <button
+              onClick={handleAllowLocationClick}
+              className="bg-emerald-500 text-white font-bold text-xl py-3 px-6 mt-8 rounded-full hover:bg-white-700"
+            >
+              Allow Location
+            </button>
           </div>
         </div>
       )}

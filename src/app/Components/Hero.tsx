@@ -18,7 +18,6 @@ const solutionVariants = {
   animate: { opacity: 1, x: 0, transition: { duration: 0.8, ease: "easeOut" } },
 };
 
-
 const HeroSection: React.FC = () => {
   const [currentSolution, setCurrentSolution] = useState(solutions[0]);
 
@@ -35,32 +34,30 @@ const HeroSection: React.FC = () => {
     <section className="section hero" id="home" aria-label="hero">
       <div className="container mx-auto px-4">
         <div className="hero-content text-center">
-          <p className="mb-4 hero-subtitle has-before">
-            Welcome to ELocate
-          </p>
+          <p className="mb-4 hero-subtitle has-before">Welcome to ELocate</p>
 
           <h1 className="h1 hero-title text-center md:text-start font-bold mb-6">
-            Your technology partner for Innovative and Impactful 
-            <br /> <motion.span
-            className="text-go-green pt-2"
+            Your technology partner for Innovative and Impactful
+            <br />{" "}
+            <motion.span
+              className="text-go-green pt-2"
               variants={solutionVariants}
               initial="initial"
               animate="animate"
               key={currentSolution}
             >
-              E-Waste {''}
+              E-Waste {""}
               {currentSolution}
             </motion.span>
           </h1>
 
           <p className="text-gray-700 mb-8 text-center md:text-start">
-          ELocate: Transforming E-Waste Management. Find E-waste facilities effortlessly with our platform. Your key to responsible recycling and sustainability.
+            ELocate: Transforming E-Waste Management. Find E-waste facilities
+            effortlessly with our platform. Your key to responsible recycling
+            and sustainability.
           </p>
 
           <div className="flex flex-row md:flex-row items-center justify-center md:justify-start sm:space-y-0 md:space-x-4 mb-10">
-            <Link href="/recycle" className="btn btn-primary mr-4">
-              Start Recycling
-            </Link>
             <Link href="/e-facilities" className="btn btn-primary mr-4">
               Locate Facility
             </Link>

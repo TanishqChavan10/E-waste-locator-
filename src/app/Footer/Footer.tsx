@@ -28,7 +28,6 @@ const Footer = () => {
       ...formData,
       [e.target.name]: e.target.value,
     } as Pick<typeof formData, keyof typeof formData>);
-    ;
   };
 
   const SendMsg = (e: React.FormEvent) => {
@@ -57,19 +56,19 @@ const Footer = () => {
   return (
     <footer className="footer projects shadow-2xl">
       <div className="footer-top md:section">
-      <ToastContainer
-        className="text-2xl"
-        position="top-right"
-        autoClose={3000}
-        hideProgressBar={false}
-        newestOnTop={false}
-        closeOnClick
-        rtl={false}
-        pauseOnFocusLoss
-        draggable
-        pauseOnHover
-        theme="dark"
-      />
+        <ToastContainer
+          className="text-2xl"
+          position="top-right"
+          autoClose={3000}
+          hideProgressBar={false}
+          newestOnTop={false}
+          closeOnClick
+          rtl={false}
+          pauseOnFocusLoss
+          draggable
+          pauseOnHover
+          theme="dark"
+        />
         <div className="container">
           <div className="footer-brand">
             <Link href="/">
@@ -82,197 +81,31 @@ const Footer = () => {
               />
             </Link>
             <p className="footer-text">
-            ELocate: Transforming E-Waste Management. Find E-waste facilities effortlessly with our platform. Your key to responsible recycling and sustainability.
+              ELocate — responsible e-waste management and facility locator.
             </p>
-            <form onSubmit={SendMsg} className="newsletter-form mb-0 md:mb-4">
-              <input
-                type="email"
-                name="email"
-                placeholder="Enter your email"
-                className="email-field"
-                value={formData.email}
-                onChange={handleInputChange}
-                required
-              />
-              <button
-                type="submit"
-                className="form-btn"
-                aria-label="Subscribe to our newsletter"
-              >
-                <IonIcon icon={paperPlane} aria-hidden="true"></IonIcon>
-              </button>
-            </form>
           </div>
           <ul className="footer-list">
             <li>
-              <p className="footer-list-title">Our Services</p>
-            </li>
-            <li>
-              <Link href="/recycle/smartphone" className="footer-link">
-                Smartphone Recycle
-              </Link>
-            </li>
-            <li>
-              <Link href="/recycle/laptop" className="footer-link">
-                Laptop Recycle
-              </Link>
-            </li>
-            <li>
-              <Link href="/recycle/accessories" className="footer-link">
-              Accessories Recycle
-              </Link>
-            </li>
-
-            <li>
-              <Link href="/recycle/tv" className="footer-link">
-                Television Recycle
-              </Link>
-            </li>
-
-            <li>
-              <Link href="/recycle/refrigerator" className="footer-link">
-              Refrigerator Recycle
-              </Link>
-            </li>
-
-            <li>
-            <Link href="/recycle/washing-machine" className="footer-link">
-                Washing Machine Recycle
-              </Link>
-            </li>
-
-          
-          </ul>
-          <ul className="footer-list">
-            <li>
-              <p className="footer-list-title">Company</p>
-            </li>
-            <li>
-              <Link href="/aboutus" className="footer-link">
-                About us
-              </Link>
-            </li>
-
-            <li>
-              <Link href="/education" className="footer-link">
-                Education
-              </Link>
-            </li>
-
-            <li>
-              <Link href="/facilities" className="footer-link">
-                E-waste Facilities
-              </Link>
-            </li>
-
-            <li>
-              <Link href="/news" className="footer-link">
-                Latest News
-              </Link>
-            </li>
-
-            <li>
-              <Link href="/contactus" className="footer-link">
-                Contact Us
-              </Link>
-            </li>
-            <li>
-              <Link href="/blogs" className="footer-link">
-                Our Blog
-              </Link>
-            </li>
-          </ul>
-          <ul className="footer-list">
-            <li>
-              <p className="footer-list-title">Contact Us</p>
-            </li>
-            <li className="footer-item">
-              <IonIcon icon={location} aria-hidden="true" className="w-8 h-8 mt-4"></IonIcon>
-              <address className="contact-link address">
-                Chh.Sambhajinagar,<br />Maharashtra,  431001
-              </address>
+              <p className="footer-list-title">Contact</p>
             </li>
             <li className="footer-item">
               <IonIcon icon={call} aria-hidden="true"></IonIcon>
-              <Link
-                target="_blank"
-                rel="noopener noreferrer"
-                href="tel:+911234567890"
-                className="contact-link"
-              >
-                +911234567890
+              <Link href="tel:+911234567890" className="contact-link">
+                +91 12345 67890
               </Link>
             </li>
             <li className="footer-item">
               <IonIcon icon={mail} aria-hidden="true"></IonIcon>
-              <Link
-                target="_blank"
-                rel="noopener noreferrer"
-                href="mailto:contact@elocate.com"
-                className="contact-link"
-              >
-                contact@elocate.com{" "}
+              <Link href="mailto:contact@elocate.com" className="contact-link">
+                contact@elocate.com
               </Link>
-            </li>
-            <li className="footer-item">
-              <ul className="social-list mb-4 md:mb-0">
-                <li>
-                  <Link
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    href="#"
-                    aria-label="linkedin"
-                    className="social-link"
-                  >
-                    <IonIcon icon={logoLinkedin}></IonIcon>
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    href="#"
-                    aria-label="Instagram"
-                    className="social-link"
-                  >
-                    <IonIcon icon={logoInstagram}></IonIcon>
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    href="#"
-                    aria-label="Twitter"
-                    className="social-link"
-                  >
-                    <IonIcon icon={logoTwitter}></IonIcon>
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    href="#"
-                    aria-label="Whatsapp"
-                    className="social-link"
-                  >
-                    <IonIcon icon={logoWhatsapp}></IonIcon>
-                  </Link>
-                </li>
-              </ul>
             </li>
           </ul>
         </div>
       </div>
       <div className="footer-bottom">
         <div className="container">
-        <p className="copyright">
-            &copy; 2023 ELocate | All Rights Reserved by{" "}
-            <Link href="#" className="copyright-link">
-              Spam Byte
-            </Link>
-          </p>
+          <p className="copyright">&copy; {new Date().getFullYear()} ELocate</p>
           <ul className="footer-bottom-list">
             <li>
               <Link href="/privacypolicy" className="footer-bottom-link">

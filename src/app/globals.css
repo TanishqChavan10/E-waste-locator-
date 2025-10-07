@@ -5,24 +5,30 @@
 :root {
 
   /**
-   * colors
+   * colors (Option A — Modern Teal / Indigo)
    */
-   
 
-  --rich-black-fogra-29-1: hsl(215, 31%, 14%);
-  --rich-black-fogra-29-2: hsl(230, 14%, 8%);
-  --rich-black-fogra-39: hsl(158, 29%, 5%);
-  --granite-gray: hsl(0, 0%, 40%);
-  --go-green_50: hsla(145, 63%, 42%, 0.5);
-  --go-green_8: hsla(145, 63%, 42%, 0.08);
-  --go-green_5: hsla(145, 63%, 42%, 0.05);
-  --light-gray: hsl(0, 0%, 80%);
-  --mint-cream: hsl(160, 100%, 98%);
-  --cultured: hsl(0, 0%, 93%);
-  --go-green: hsl(145, 63%, 42%);
-  --white: hsl(0, 0%, 100%);
-  --jet: hsl(0, 0%, 18%);
-  --error: hsl(0, 83%, 54%);
+  /* primary brand teal */
+  --go-green: #0ea5a4; /* teal-500 */
+  --go-green_50: rgba(14,165,164,0.5);
+  --go-green_8: rgba(14,165,164,0.08);
+  --go-green_5: rgba(14,165,164,0.05);
+
+  /* backgrounds & surfaces */
+  --mint-cream: #F0FAFF; /* very light blue for hero */
+  --cultured: #F3F4F6; /* light surface */
+  --light-gray: #E5E7EB; /* subtle gray */
+  --white: #ffffff;
+
+  /* text / dark tones */
+  --rich-black-fogra-29-1: #0f172a; /* slate-900, primary body text */
+  --rich-black-fogra-29-2: #071124; /* deeper shade for overlays */
+  --rich-black-fogra-39: #06202a; /* dark navy used for nav background */
+  --jet: #111827;
+  --granite-gray: #64748b; /* muted text */
+
+  /* feedback */
+  --error: #ef4444; /* red-500 */
 
   /**
    * typography
